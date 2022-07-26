@@ -17,7 +17,6 @@ Plugins used in the example includes:
   local gitsigns = require('gitsigns')
 
   local git_mode_name = "Git_Mode"
-  local git_mode_icon = ""
   local git_mode_key = "<leader>g"
 
   local noremap = { noremap = true }
