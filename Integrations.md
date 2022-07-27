@@ -150,4 +150,4 @@ related to `Git_Mode`.
 
 When you exit `Git_Mode` hydra, 
 all `Git_Mode` commands 
-will also removed from `command_center`.
+will also be removed from `command_center`.
